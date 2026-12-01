@@ -1,7 +1,9 @@
 ## Hi there 👋
 
+I am Aris, a 19 year old who loves to build and grow things and also a Management and science of Technology Student at AUEB! 
+
+
 <!--
-**arisregklis/arisregklis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
